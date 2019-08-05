@@ -1,5 +1,4 @@
 # EVALUATION TOOL FOR CELL SEGMENTATION AND TRACKING
-version 1.0.0
 
 **Technical information can be found in ReadMe.txt file.**
 
